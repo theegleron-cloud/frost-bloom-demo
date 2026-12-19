@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Frost_Bloom — Handmade Crochet Orders</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:#3d2c35;background:#fff8f5}button,input,select,textarea{font:inherit}
+.hero{min-height:92vh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:40px;padding:48px 7vw;background:radial-gradient(circle at 15% 20%,#ffe3ec,transparent 35%),linear-gradient(135deg,#fff8f5,#f3e8ff)}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-family:Arial,sans-serif;font-size:12px;color:#9d5c7a;font-weight:700}
+h1{font-size:clamp(48px,7vw,92px);line-height:.95;margin:14px 0;color:#402b3a}h1 em{color:#c45b84}
+.lead{font-size:20px;line-height:1.65;color:#6b5560;max-width:620px}.btn{border:0;border-radius:999px;padding:15px 26px;background:#402b3a;color:#fff;cursor:pointer;font-family:Arial,sans-serif;font-weight:700}.btn.alt{background:#fff;color:#402b3a;border:1px solid #e5cbd6}
+.heroimg{height:72vh;border-radius:36px;object-fit:cover;width:100%;box-shadow:0 30px 70px #7a4a5f33}
+section{padding:72px 7vw}h2{font-size:42px;margin:0 0 12px}.sub{color:#755f6a;font-size:18px;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}.card{background:#fff;border:1px solid #f0dbe4;border-radius:26px;overflow:hidden;box-shadow:0 16px 40px #7a4a5f14}.card img{width:100%;height:230px;object-fit:cover}.card div{padding:22px}.tag{font-family:Arial;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#c45b84;font-weight:700}
+.formwrap{display:grid;grid-template-columns:1fr 1fr;gap:34px;background:#402b3a;color:#fff;border-radius:36px;padding:42px}.formwrap .sub{color:#e9d5df}
+label{display:block;font-family:Arial;font-size:13px;font-weight:700;margin:16px 0 7px}input,select,textarea{width:100%;padding:13px 15px;border-radius:14px;border:1px solid #ffffff33;background:#ffffff14;color:#fff}select option{color:#222}
+.swatches{display:flex;gap:10px;flex-wrap:wrap}.sw{width:42px;height:42px;border-radius:50%;border:3px solid transparent;cursor:pointer}.sw.on{border-color:#fff;transform:scale(1.12)}
+.summary{background:#fff;color:#402b3a;border-radius:24px;padding:26px;line-height:1.7;white-space:pre-wrap;min-height:260px}
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}.col{background:#fdf0f4;border-radius:24px;padding:18px;min-height:300px}.col h3{font-family:Arial;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+.order{background:#fff;border-radius:18px;padding:16px;margin:12px 0;box-shadow:0 8px 24px #7a4a5f14}.order button{margin-top:10px;border:0;border-radius:999px;padding:8px 13px;background:#f3e8ff;cursor:pointer;font-family:Arial;font-weight:700}
+footer{padding:38px 7vw;text-align:center;color:#755f6a}
+@media(max-width:850px){.hero,.formwrap{grid-template-columns:1fr}.grid,.board{grid-template-columns:1fr}.heroimg{height:48vh}}
+</style></head><body>
+<header class="hero"><div><p class="eyebrow">Handmade with love by Asha</p><h1>Frost<em>_Bloom</em></h1>
+<p class="lead">Soft, handmade crochet pieces made to order — choose a favourite, pick your colours, and send a custom request in one simple place. No lost messages, no confusion.</p>
+<p><button class="btn" onclick="document.getElementById('order').scrollIntoView({behavior:'smooth'})">Start a custom order</button>
+<button class="btn alt" onclick="document.getElementById('pieces').scrollIntoView({behavior:'smooth'})">See the pieces</button></p>
+<p class="sub">✿ Made to order &nbsp;·&nbsp; ✿ Your colours &nbsp;·&nbsp; ✿ Gift-ready packaging</p></div>
+<img class="heroimg" src="https://images.unsplash.com/photo-1584992236310-6edddc08acff?auto=format&fit=crop&w=1400&q=85" alt="Colourful yarn and crochet hooks"></header>
+
+<section id="pieces"><p class="eyebrow">Loved pieces</p><h2>Choose your bloom</h2><p class="sub">Tap a piece and it fills your order form below.</p>
+<div class="grid">
+<article class="card"><img src="https://images.unsplash.com/photo-1584992236310-6edddc08acff?auto=format&fit=crop&w=900&q=80"><div><span class="tag">Custom colours</span><h3>Crochet Flower Bouquet</h3><p>A bouquet that never wilts — perfect for gifts, desks and special days.</p><button class="btn" onclick="pick('Crochet Flower Bouquet')">Order this</button></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=900&q=80"><div><span class="tag">Handmade</span><h3>Amigurumi Friend</h3><p>A soft little companion, crocheted stitch by stitch in your chosen colours.</p><button class="btn" onclick="pick('Amigurumi Friend')">Order this</button></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1584992236310-6edddc08acff?auto=format&fit=crop&w=900&q=80&sat=-35"><div><span class="tag">Made to order</span><h3>Keychain &amp; Bag Charm</h3><p>A tiny bloom to carry everywhere — sweet for bags, keys and gifting.</p><button class="btn" onclick="pick('Keychain & Bag Charm')">Order this</button></div></article>
+</div></section>
+
+<section id="order"><div class="formwrap"><div><p class="eyebrow" style="color:#f2b8cf">Custom request</p><h2>Tell Asha what you dream of</h2>
+<p class="sub">Pick a piece, choose yarn colours, add the details — your request summary appears ready to send.</p>
+<label>Your name</label><input id="name" placeholder="e.g. Sara">
+<label>Piece</label><select id="piece"><option>Crochet Flower Bouquet</option><option>Amigurumi Friend</option><option>Keychain &amp; Bag Charm</option><option>Something completely custom</option></select>
+<label>Yarn colours</label><div class="swatches" id="sw"></div>
+<label>Quantity</label><input id="qty" type="number" min="1" value="1">
+<label>Needed by</label><input id="date" type="date">
+<label>Details</label><textarea id="details" rows="3" placeholder="Size, occasion, gift note, inspiration..."></textarea>
+<p><button class="btn" style="background:#c45b84" onclick="makeSummary()">Create my request</button></p></div>
+<div><label style="margin-top:0">Your request summary</label><div class="summary" id="summary">Your lovely request will appear here…</div>
+<p><button class="btn alt" onclick="copySummary()">Copy request</button></p><p class="sub" id="copied"></p></div></div></section>
+
+<section><p class="eyebrow">For Asha</p><h2>Every order, beautifully organised</h2><p class="sub">New requests move from first message to finished piece — tap a card to move it along.</p>
+<div class="board" id="board"></div></section>
+<footer>Frost_Bloom · Handmade crochet by Asha · Made to order, made with love ✿</footer>
+<script>
+const colors=[['Blush pink','#f4a9c0'],['Cream','#f6ead8'],['Lavender','#c9b6e4'],['Sage','#a9c3a4'],['Sky','#a8cbe8'],['Terracotta','#d08a6a'],['Butter','#f2d492'],['Chocolate','#8a5a44']];
+let chosen=new Set(['Blush pink','Cream']);
+const sw=document.getElementById('sw');
+colors.forEach(([n,c])=>{const b=document.createElement('button');b.className='sw'+(chosen.has(n)?' on':'');b.style.background=c;b.title=n;b.onclick=()=>{chosen.has(n)?chosen.delete(n):chosen.add(n);b.classList.toggle('on')};sw.appendChild(b)});
+function pick(p){document.getElementById('piece').value=p;document.getElementById('order').scrollIntoView({behavior:'smooth'})}
+function makeSummary(){const v=id=>document.getElementById(id).value;
+document.getElementById('summary').textContent=`Hello Asha! I would love to order from Frost_Bloom ✿\n\nName: ${v('name')||'—'}\nPiece: ${v('piece')}\nColours: ${[...chosen].join(', ')||'Your choice'}\nQuantity: ${v('qty')}\nNeeded by: ${v('date')||'Flexible'}\nDetails: ${v('details')||'—'}\n\nPlease let me know the next steps. Thank you!`}
+function copySummary(){navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('summary').textContent);document.getElementById('copied').textContent='Copied — ready to send to Asha.'}
+const stages=['New request','Making','Ready to send','Done'];
+let orders=[['Sara','Flower bouquet · blush + cream',0],['Mina','Amigurumi bunny · lavender',1],['Areeba','Bag charm · sage',2],['Hana','Keychain set · butter yellow',3]];
+function render(){const b=document.getElementById('board');b.innerHTML='';
+stages.forEach((s,i)=>{const col=document.createElement('div');col.className='col';col.innerHTML=`<h3>${s}</h3>`;
+orders.filter(o=>o[2]===i).forEach(o=>{const d=document.createElement('div');d.className='order';d.innerHTML=`<strong>${o[0]}</strong><br>${o[1]}`+(i<3?`<br><button>Move to ${stages[i+1]} →</button>`:'<br>✿ Complete');
+const btn=d.querySelector('button');if(btn)btn.onclick=()=>{o[2]++;render()};col.appendChild(d)});b.appendChild(col)})}
+render();
+</script></body></html>
